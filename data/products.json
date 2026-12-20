@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tel-001",
+    "name": "Smartphone Android",
+    "category": "Téléphones",
+    "price": 85000,
+    "stock": 8,
+    "description": "Smartphone Android, double SIM, grande autonomie.",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "pc-001",
+    "name": "Ordinateur portable",
+    "category": "Ordinateurs",
+    "price": 245000,
+    "stock": 4,
+    "description": "Ordinateur portable pour les études et le travail.",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "audio-001",
+    "name": "Casque Bluetooth",
+    "category": "Écouteurs et casques",
+    "price": 18000,
+    "stock": 12,
+    "description": "Casque sans fil avec son immersif.",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "acc-001",
+    "name": "Souris sans fil",
+    "category": "Accessoires informatiques",
+    "price": 7500,
+    "stock": 15,
+    "description": "Souris ergonomique sans fil.",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "bat-001",
+    "name": "Chargeur rapide USB-C",
+    "category": "Chargeurs et batteries",
+    "price": 6500,
+    "stock": 20,
+    "description": "Chargeur rapide USB-C. Vérifiez la compatibilité avec votre appareil.",
+    "image": "",
+    "active": true
+  }
+]
